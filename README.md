@@ -97,13 +97,6 @@ I'm a software developer with professional experience since 2024, building web a
 - Design AI agents, chatbots, and workflow automations that connect LLMs to tools and APIs
 - Develop internal web applications, automate repetitive processes, and create Power BI dashboards
 
-## 📈 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=thomasrey99&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thomasrey99&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
 ## 📫 Let's connect
 
 I'm open to opportunities in full stack, backend, and AI automation. The best way to reach me is by email or LinkedIn.
